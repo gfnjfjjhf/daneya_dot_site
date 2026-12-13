@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ТОВ «ДАНЕЯ» — Інструментальне виробництво</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <span class="logo">ТОВ «ДАНЕЯ»</span>
+            <nav>
+                <a href="#about">Про нас</a>
+                <a href="#services">Послуги</a>
+                <a href="#contacts">Контакти</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="banner">
+        <div class="container">
+            <h1>Виробництво інструментів, прес-форм і штампів</h1>
+            <p>Українське виробниче підприємство в м. Івано-Франківськ (ЄДРПОУ 20540833)</p>
+            <a href="#contacts" class="btn">Залишити заявку</a>
+        </div>
+    </section>
+
+    <main class="container">
+        <section id="about" class="block">
+            <h2>Про підприємство</h2>
+            <p><strong>ТОВ «ДАНЕЯ»</strong> спеціалізується на виготовленні технологічного оснащення, прес-форм, штампів та точній механічній обробці металу за кресленнями замовника.</p>
+        </section>
+
+        <section id="services" class="block">
+            <h2>Напрями роботи</h2>
+            <ul class="list">
+                <li><strong>Прес-форми та штампи:</strong> проєктування, виготовлення та ремонт оснастки для лиття й штампування.</li>
+                <li><strong>Спеціальний інструмент:</strong> виробництво різального та вимірювального інструменту під замовлення.</li>
+                <li><strong>Металообробка:</strong> токарні, фрезерні та шліфувальні роботи високої точності.</li>
+            </ul>
+        </section>
+
+        <section id="contacts" class="block">
+            <h2>Контакти та зворотний зв'язок</h2>
+            <p><strong>Адреса:</strong> м. Івано-Франківськ, Україна</p>
+            <p><strong>Код ЄДРПОУ:</strong> 20540833</p>
+            <p><strong>Email:</strong> office@daneya.if.ua</p>
+
+            <form id="feedbackForm">
+                <input type="text" id="name" placeholder="Ваше ім'я" required>
+                <input type="text" id="contact" placeholder="Телефон або Email" required>
+                <textarea id="message" rows="3" placeholder="Опишіть ваше замовлення..." required></textarea>
+                <button type="submit" class="btn">Надіслати</button>
+                <p id="resultText" class="result"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 ТОВ «ДАНЕЯ» • м. Івано-Франківськ</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
